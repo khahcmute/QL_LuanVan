@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Compile Update="FCapNhatTienDo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FChoDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FChoDiemGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FDeTaiChoDuyet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FDeTaiDuyet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FDeTaiGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FGuiTinNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FNopBai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FNhiemVuSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FThayDoiDeTai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FThayDoiNhiemVu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FThemDeTai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FThemNhiemVu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FThongBao.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FThongKe.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FTinNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FTinNhanGV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FTinNhanSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FXemDiem.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FXemDTChoDuyet.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FGiangVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FDangNhap.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FDeTaiSV.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FThongTinCaNhan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FSinhVien.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FDangKyDeTai.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FTienDo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FXemNhiemVu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FXemTienDo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="UCChat.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCChoDiem.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCChoDiemGV.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCDeTai.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCDeTaiCD.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCNhiemVu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCThemNhiemVu.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCThoaiGui.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCThoaiNhan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCThongTinDeTai.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCTienDo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCTinNhan.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Update="UCXemTienDo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>
